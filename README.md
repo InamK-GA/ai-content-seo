@@ -27,8 +27,7 @@ source venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
-# Setup environment variables
-cp .env.example .env
+
 
 ```
 
@@ -39,5 +38,4 @@ cd frontend
 # Install dependencies
 npm install
 
-# Setup environment variables
-cp .env.example .env
+
