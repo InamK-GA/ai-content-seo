@@ -1,0 +1,43 @@
+
+
+## Prerequisites
+- Python 3.13.1
+
+
+---
+
+##  Getting Started
+
+
+
+
+### 1. Backend Setup (Python)
+```bash
+cd backend
+
+# Create virtual environment
+python -m venv venv
+
+# Activate it
+# On Windows:
+venv\Scripts\activate
+# On Mac/Linux:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Setup environment variables
+cp .env.example .env
+
+```
+
+### 2. Frontend Setup (React)
+```bash
+cd frontend
+
+# Install dependencies
+npm install
+
+# Setup environment variables
+cp .env.example .env
